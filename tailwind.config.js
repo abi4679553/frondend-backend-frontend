@@ -9,7 +9,13 @@ module.exports = {
     "./src/**/*.{js,ts,jsx,tsx,mdx}",
   ],
   theme: {
-    extend: {},
+    extend: {
+      colors:{
+        primary:" #0058be",
+        secondary:"#006a61"
+      }
+    },
   },
   plugins: [],
 }
+

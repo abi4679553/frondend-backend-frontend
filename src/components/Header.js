@@ -1,5 +1,5 @@
 import React from 'react';
-import { User } from "lucide-react";
+import { Sparkles } from "lucide-react";
 
 function Header() {
 
@@ -10,22 +10,22 @@ function Header() {
   ];
 
   const buttons = [
-    { id: 1, name: "Log in", color: "bg-blue-900" },
-    { id: 2, name: "Sign in", color: "bg-red-900" }
+    { id: 1, name: "Log in", color: "bg-primary" },
+    { id: 2, name: "Sign Up", color: "bg-secondary" }
   ];
 
   return (
-    <header className="flex justify-between py-4 ml-[15%] mr-[10%]">
+    <header className="flex justify-between py-4 ml-[15%] mr-[10%] sticky">
 
-      <div className='flex items-center gap-2 '>
-        <User size={35}  />
+      <div className='flex  items-center gap-1 '>
+        <Sparkles size={25} className='mt-3' />
         <h1 className="text-3xl font-serif hover:text-blue-400 text-blue-900 mt-4">
-          Abi
+          AuthPro
         </h1>
       </div>
 
       
-      <div className="flex gap-[30%] text-xl text-blue-900  mt-4">
+      <div className="flex gap-[30%] text-2xl text-blue-900  mt-4">
 
         {navItems.map((item) => (
           <a
